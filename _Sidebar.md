@@ -1,4 +1,9 @@
-## Module Quick Links
+# Quick Links
+## Tutorial
+(Nothing here yet.)
+
+***
+## Modules 
 ### MousAI
 * Focus
 * Danger
@@ -11,3 +16,7 @@
 * Script 1
 * Script 2
 * Script 3
+
+***
+## Contributing
+[How to Contribute](https://github.com/MousAIDungeon/script-pack-1/wiki/How-to-Contribute)
