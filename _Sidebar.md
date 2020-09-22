@@ -1,4 +1,4 @@
-## Modules
+## Module Quick Links
 ### MousAI
 * Focus
 * Danger
