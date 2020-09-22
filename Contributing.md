@@ -11,7 +11,7 @@ This solves a few problems that both you and the users of your scripts might fac
 * Having a single trusted source for curated user-friendly scripts, especially for new users/subscribers who don't know where to start
 
 In short, by contributing to this pack, you not only make your script more accessible to scenario writers, but you also increase your own visibility and the value of this pack, which in turn increases all contributors' visibility! It's win-win-win. Not only do contributors receive due credit, but they are free to include a link back to their own scripts and scenarios. (We'll figure out how best to do this as we go along, but right now I'm thinking of an in-game help page for each module that includes credit and a link, if the contributor desires.)
-### OK, I'm sold. How do I contribute?
+### How do I contribute?
 There are two ways to contribute:
 1. By improving the framework
 2. By contributing a module
