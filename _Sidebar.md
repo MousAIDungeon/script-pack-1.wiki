@@ -19,4 +19,4 @@
 
 ***
 ## [Contributing](https://github.com/MousAIDungeon/script-pack-1/wiki/Contributing)
-[How to Contribute](https://github.com/MousAIDungeon/script-pack-1/wiki/How-to-Contribute)
+[Why this pack?](https://github.com/MousAIDungeon/script-pack-1/wiki/Contributing#why-this-pack)
