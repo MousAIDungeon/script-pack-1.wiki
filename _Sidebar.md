@@ -20,3 +20,5 @@
 ***
 ## [Contributing](https://github.com/MousAIDungeon/script-pack-1/wiki/Contributing)
 [Why this pack?](https://github.com/MousAIDungeon/script-pack-1/wiki/Contributing#why-this-pack)
+
+[How do I contribute?](https://github.com/MousAIDungeon/script-pack-1/wiki/Contributing#how-do-i-contribute)
