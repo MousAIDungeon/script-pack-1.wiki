@@ -1,7 +1,7 @@
 # Contributing to the Script Pack
-**The following section is for script writers who want to contribute to this project.**
+**The following section is for script writers who would like to contribute to this project.**
 ## Why this pack?
-The MousAI Script Pack is a framework designed to be a home for all kinds of useful scripts for use in scenarios hosted and played on the AI Dungeon website. It takes care of the heavy lifting of integrating with the website's ever-changing features and scripting backend, as well as integrating and ensuring compatibility with scripts from other script writers, allowing you to simply focus on adding the functionality you want to see.
+The MousAI Script Pack is a framework designed to be a home for all kinds of useful scripts for use in scenarios hosted and played on the AI Dungeon website or its app. It takes care of the heavy lifting of integrating with the website's ever-changing features and scripting backend, as well as integrating and ensuring compatibility with scripts from other script writers, allowing you to simply focus on adding the functionality you want to see.
 
 This solves a few problems that both you and the users of your scripts might face, especially those without a coding background:
 * Finding you and your scripts in a sea of scenarios that otherwise have nothing to do with scripts/scripting
